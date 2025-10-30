@@ -3,3 +3,8 @@ requests>=2.32.0
 streamlit>=1.37.0
 tqdm>=4.66.0
 regex>=2024.5.15
+jsonschema>=4.0.0
+loguru>=0.7.0
+pytest>=7.0.0
+pydantic>=1.10.0
+

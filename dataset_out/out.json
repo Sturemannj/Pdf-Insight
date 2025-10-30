@@ -1,0 +1,77 @@
+{
+  "file": "/tmp/tmpv28yxq4j.pdf",
+  "num_pages": 7,
+  "sections": [
+    {
+      "index": 0,
+      "start_page": 1,
+      "end_page": 3,
+      "summary": "Fulltekst-indeks for nøkkelord. KAN OFFENTLIGGJØRES iht. KAN OFFENTLIGGJØRES iht. KAN OFFENTLIGGJØRES iht.",
+      "keywords": [
+        "feedback",
+        "datasett",
+        "output",
+        "piloten",
+        "tilbake",
+        "systemet",
+        "kontekst"
+      ]
+    },
+    {
+      "index": 1,
+      "start_page": 4,
+      "end_page": 6,
+      "summary": "Re-rangering og sammendrag skal levere kort svar under to sekunder og oppsummering \nmed kildesitater under fem sekunder. KAN OFFENTLIGGJØRES iht. KAN OFFENTLIGGJØRES iht. Enkle ytelsesmål for pilot:  første treffliste under fem sekunder ved opptil én million \ntekstbiter, åpning av kilde under to sekunder fra NVMe, generering av Top -5 under tre \nsekunder.",
+      "keywords": [
+        "under",
+        "sekunder",
+        "tilgang",
+        "skal",
+        "bevis",
+        "avdeling",
+        "pilot",
+        "eksport"
+      ]
+    },
+    {
+      "index": 2,
+      "start_page": 7,
+      "end_page": 7,
+      "summary": "Diagrammer for presentasjon  \nArkitekturdiagram som viser dataflyten fra Input til Feedback med AI -komponenter og \nlagring. Pilotoppsett som viser én server med GPU, lagring og tjenester. Leveres i PNG/SVG for \npresentasjon. KAN OFFENTLIGGJØRES iht.",
+      "keywords": [
+        "gjør",
+        "observasjon",
+        "presentasjon",
+        "viser",
+        "feedback",
+        "lagring",
+        "offentliggjøres",
+        "sikkerhetsdirektivet"
+      ]
+    }
+  ],
+  "tags": [
+    "avdeling",
+    "bevis",
+    "datasett",
+    "eksport",
+    "feedback",
+    "gjør",
+    "kontekst",
+    "lagring",
+    "observasjon",
+    "offentliggjøres",
+    "output",
+    "pilot",
+    "piloten",
+    "presentasjon",
+    "sekunder",
+    "sikkerhetsdirektivet",
+    "skal",
+    "systemet",
+    "tilbake",
+    "tilgang",
+    "under",
+    "viser"
+  ]
+}

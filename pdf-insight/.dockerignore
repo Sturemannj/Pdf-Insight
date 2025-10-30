@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.pyc
+.git/
+build/
+dist/
+*.egg-info
+node_modules/
+/.devcontainer/

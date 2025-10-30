@@ -1,0 +1,41 @@
+{
+  "num_observations": 9,
+  "tags": {
+    "jllis": 4,
+    "kultur": 4,
+    "learned": 4,
+    "lesson": 4,
+    "lessons": 4,
+    "obligatorisk": 4,
+    "offentliggjøres": 9,
+    "sikrer": 4,
+    "avdeling": 5,
+    "bevis": 5,
+    "datasett": 5,
+    "eksport": 5,
+    "feedback": 5,
+    "gjør": 5,
+    "hver": 1,
+    "kontekst": 5,
+    "lagring": 5,
+    "observasjon": 5,
+    "output": 5,
+    "pilot": 5,
+    "piloten": 5,
+    "presentasjon": 5,
+    "sekunder": 5,
+    "sikkerhetsdirektivet": 5,
+    "skal": 5,
+    "systemet": 5,
+    "tilbake": 5,
+    "tilgang": 5,
+    "under": 5,
+    "viser": 5
+  },
+  "last_settings": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "section_pages": 3,
+    "max_tokens": 512
+  }
+}
